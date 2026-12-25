@@ -7,21 +7,33 @@ Du gibst die Füllhöhe in cm ein, TankPilot sagt dir, wie viel Gramm Salz und w
 ## Was die App kann
 
 - **Neu ansetzen:** fertiges Rezept mit Mischanleitung zum Abhaken
-- **Nachfüllen:** rechnet aus Füllhöhe und EC, ob Wasser reicht oder Nährlösung nötig ist
+- **Nachfüllen:** sagt dir, ob Wasser reicht oder Nährlösung nötig ist, und warum
 - **Eigene Dünger:** Salze, Volldünger und Flüssigdünger nach Etikett eintragen
 - **Eigenes Wasser:** rechnet mit deiner Wasseranalyse, von Osmose bis hart
+- **Messrunde:** alle Tanks nacheinander messen, danach steht da, was zu tun ist
 - **Tagebuch:** Messungen, Verlauf, Notizen und Fotos für bis zu 6 Tanks
 - **Pflanzendoktor:** hilft bei Mangel, Überschuss und Schädlingen
 - **EC-Anzeige:** Eingabe in mS/cm, µS/cm oder ppm
+
+## Neu in 1.6.0
+
+- Übersicht und Tank-Seite zeigen den nächsten Schritt ganz oben
+- Nachfüllen erklärt den Unterschied zwischen Wasser, Nährlösung und neu ansetzen
+- Spurenelemente in der Mischanleitung
+- Prüfung der EC-Rechnung nach vier Neuansätzen
+- Erinnerung an die Sicherung alle 30 Tage
+- Anleitung in der App unter Einstellungen
 
 ## Installieren
 
 Du brauchst ein Handy mit Android 8 oder neuer.
 
-1. Unter **Releases** die Datei `tankpilot-1.4.1.apk` herunterladen.
+1. Unter **Releases** die Datei `tankpilot-1.6.0.apk` herunterladen.
 2. Die Datei auf dem Handy öffnen.
 3. Fragt Android nach „Unbekannte Apps installieren“, für diesen Browser oder Dateimanager erlauben.
 4. TankPilot öffnen und die Einrichtung durchgehen.
+
+Vor jedem Update in der App eine Sicherung speichern.
 
 ## Das solltest du bereithalten
 
@@ -51,8 +63,8 @@ Die App ist eine Rechenhilfe ohne Gewähr. Soweit gesetzlich zulässig, wird kei
 
 ## Prüfsumme
 
-SHA-256 von `tankpilot-1.4.1.apk`:
+SHA-256 von `tankpilot-1.6.0.apk`:
 
 ```
-3bccae3c4a5154c257b17d25939d01d2e911ba9db71dad03ec101a17b9d242e7
+d314cafd489e4349228ee7be9392ac1534b4bef6676f6e1c2665215a9a9e36f9
 ```
