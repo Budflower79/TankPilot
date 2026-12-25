@@ -1,2 +1,58 @@
 # TankPilot
-Nährlösungs-Rechner und Tagebuch für Hydroponik. Kostenlos, ohne Internet, ohne Konto.
+
+**Nährlösungs-Rechner und Tagebuch für Hydroponik. Kostenlos, ohne Internet, ohne Konto.**
+
+Du gibst die Füllhöhe in cm ein, TankPilot sagt dir, wie viel Gramm Salz und wie viel Milliliter Säure in den Tank gehören.
+
+## Was die App kann
+
+- **Neu ansetzen:** fertiges Rezept mit Mischanleitung zum Abhaken
+- **Nachfüllen:** rechnet aus Füllhöhe und EC, ob Wasser reicht oder Nährlösung nötig ist
+- **Eigene Dünger:** Salze, Volldünger und Flüssigdünger nach Etikett eintragen
+- **Eigenes Wasser:** rechnet mit deiner Wasseranalyse, von Osmose bis hart
+- **Tagebuch:** Messungen, Verlauf, Notizen und Fotos für bis zu 6 Tanks
+- **Pflanzendoktor:** hilft bei Mangel, Überschuss und Schädlingen
+- **EC-Anzeige:** Eingabe in mS/cm, µS/cm oder ppm
+
+## Installieren
+
+Du brauchst ein Handy mit Android 8 oder neuer.
+
+1. Unter **Releases** die Datei `tankpilot-1.4.1.apk` herunterladen.
+2. Die Datei auf dem Handy öffnen.
+3. Fragt Android nach „Unbekannte Apps installieren“, für diesen Browser oder Dateimanager erlauben.
+4. TankPilot öffnen und die Einrichtung durchgehen.
+
+## Das solltest du bereithalten
+
+- Wasserwerte vom Wasserwerk (stehen meist auf dessen Webseite)
+- Etiketten deiner Dünger und Säuren
+- Maße deines Tanks
+- EC- und pH-Messgerät, Feinwaage, Messspritze
+
+## Deine Daten
+
+Alles bleibt auf deinem Handy. Die App hat keine Internet-Berechtigung und kann nichts verschicken.
+
+Speichere ab und zu eine Sicherung: **Einstellungen → App & Sicherung → Sicherung speichern**. Fotos sind darin nicht enthalten.
+
+## Sicherheit und Haftung
+
+- Säuren sind ätzend: Schutzbrille und Handschuhe tragen.
+- Säure immer ins Wasser geben, nie umgekehrt.
+- Säuren nie miteinander oder mit Chlorreinigern mischen.
+- pH und EC immer selbst nachmessen.
+
+Die App ist eine Rechenhilfe ohne Gewähr. Soweit gesetzlich zulässig, wird keine Haftung für Schäden an Gesundheit, Pflanzen oder Sachen übernommen, die aus der Anwendung der Ergebnisse entstehen. Maßgeblich sind die Etiketten und Sicherheitsdatenblätter der verwendeten Produkte.
+
+## Nutzung
+
+© 2026 TankPilot. Alle Rechte vorbehalten. Du darfst die App für den eigenen Gebrauch kostenlos nutzen. Verändern oder weiterverbreiten ist ohne Erlaubnis nicht gestattet.
+
+## Prüfsumme
+
+SHA-256 von `tankpilot-1.4.1.apk`:
+
+```
+3bccae3c4a5154c257b17d25939d01d2e911ba9db71dad03ec101a17b9d242e7
+```
