@@ -7,6 +7,7 @@ Du gibst die Füllhöhe in cm ein, TankPilot sagt dir, wie viel Gramm Salz und w
 ## Was die App kann
 
 - **Neu ansetzen:** fertiges Rezept mit Mischanleitung zum Abhaken
+- **pH einstellen:** nennt den nächsten kleinen Schritt und erinnert an das Nachmessen
 - **Nachfüllen:** sagt dir, ob Wasser reicht oder Nährlösung nötig ist, und warum
 - **Eigene Dünger:** Salze, Volldünger und Flüssigdünger nach Etikett eintragen
 - **Eigenes Wasser:** rechnet mit deiner Wasseranalyse, von Osmose bis hart
@@ -15,25 +16,29 @@ Du gibst die Füllhöhe in cm ein, TankPilot sagt dir, wie viel Gramm Salz und w
 - **Pflanzendoktor:** hilft bei Mangel, Überschuss und Schädlingen
 - **EC-Anzeige:** Eingabe in mS/cm, µS/cm oder ppm
 
-## Neu in 1.6.0
+## Neu in 1.7.0
 
-- Übersicht und Tank-Seite zeigen den nächsten Schritt ganz oben
-- Nachfüllen erklärt den Unterschied zwischen Wasser, Nährlösung und neu ansetzen
-- Spurenelemente in der Mischanleitung
-- Prüfung der EC-Rechnung nach vier Neuansätzen
-- Erinnerung an die Sicherung alle 30 Tage
-- Anleitung in der App unter Einstellungen
+**Wichtig: Fehler bei der pH-Korrektur behoben.** Bis 1.6.0 konnte die App zu viel Säure vorschlagen, wenn der Säurepuffer des Wassers schon verbraucht war. Der pH fiel dann zu tief. Bitte auf 1.7.0 aktualisieren.
+
+- pH senken: kleine, vorsichtige Schritte mit Erinnerung an das Nachmessen
+- pH zu niedrig: die App nennt, wie viel frisches Leitungswasser ihn anhebt, bei Osmose- und Regenwasser rät sie zu pH-Plus
+- Einrichtung fragt Sorte und Alter der Pflanzen ab und zeigt Fehler sofort an der richtigen Stelle
+- Nachfüllen über 10 L: auf zwei Kannen aufgeteilt, Calcium getrennt
+- Pflanzendoktor unterscheidet mit Bildern braune Spitzen von braunen Rändern
+- Blüte: Ziel-EC jetzt 1,90 (Autoflower 1,80), Nährstoffe der Hauptblüte angepasst. Je nach Wasser verschiebt die App den Zielwert.
+- Nur Phosphorsäure im Einsatz: Volldünger ist auch im Wachstum dabei, damit Spurenelemente nicht fehlen
+- Eigene Ammonium-Grenze bleibt gespeichert, Erinnerung an das Kalibrieren ist einstellbar
 
 ## Installieren
 
 Du brauchst ein Handy mit Android 8 oder neuer.
 
-1. Unter **Releases** die Datei `tankpilot-1.6.0.apk` herunterladen.
+1. Unter **Releases** die Datei `tankpilot-1.7.0.apk` herunterladen.
 2. Die Datei auf dem Handy öffnen.
 3. Fragt Android nach „Unbekannte Apps installieren“, für diesen Browser oder Dateimanager erlauben.
 4. TankPilot öffnen und die Einrichtung durchgehen.
 
-Vor jedem Update in der App eine Sicherung speichern.
+**Update von 1.6.0:** erst in der App eine Sicherung speichern, dann die neue Datei einfach darüber installieren. Deine Daten bleiben erhalten.
 
 ## Das solltest du bereithalten
 
@@ -63,8 +68,9 @@ Die App ist eine Rechenhilfe ohne Gewähr. Soweit gesetzlich zulässig, wird kei
 
 ## Prüfsumme
 
-SHA-256 von `tankpilot-1.6.0.apk`:
+SHA-256 von `tankpilot-1.7.0.apk`:
 
 ```
-d314cafd489e4349228ee7be9392ac1534b4bef6676f6e1c2665215a9a9e36f9
+23bd24d72e240ff3bf84ea50b8d551782227a2714e6c0df8d6527a9e55e2189d
 ```
+
