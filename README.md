@@ -16,6 +16,18 @@ Du gibst die Füllhöhe in cm ein, TankPilot sagt dir, wie viel Gramm Salz und w
 - **Pflanzendoktor:** hilft bei Mangel, Überschuss und Schädlingen
 - **EC-Anzeige:** Eingabe in mS/cm, µS/cm oder ppm
 
+## So sieht die App aus
+
+| **Übersicht** | **Tank-Seite** | **Neu ansetzen** |
+| :---: | :---: | :---: |
+| <img src="bilder/1-uebersicht.png" alt="Übersicht mit zwei Tanks, EC, pH und nächstem Schritt" width="240"> | <img src="bilder/2-tank.png" alt="Tank-Seite mit Messwerten und Nährstoffen" width="240"> | <img src="bilder/3-mischanleitung.png" alt="Mischanleitung mit Mengen zum Abhaken" width="240"> |
+
+| **Nachfüllen** | **pH einstellen** | **Pflanzendoktor** |
+| :---: | :---: | :---: |
+| <img src="bilder/4-nachfuellen.png" alt="Nachfüllen mit Begründung und Schritten" width="240"> | <img src="bilder/5-ph.png" alt="Vorschlag für einen kleinen Säureschritt" width="240"> | <img src="bilder/6-doktor.png" alt="Pflanzendoktor mit Zeichnungen der Blätter" width="240"> |
+
+Die Werte auf den Bildern sind Beispiele. Mengen nicht abschreiben, die App rechnet sie für dein Wasser und deine Dünger aus.
+
 ## Neu in 1.7.0
 
 **Wichtig: Fehler bei der pH-Korrektur behoben.** Bis 1.6.0 konnte die App zu viel Säure vorschlagen, wenn der Säurepuffer des Wassers schon verbraucht war. Der pH fiel dann zu tief. Bitte auf 1.7.0 aktualisieren.
@@ -73,4 +85,3 @@ SHA-256 von `tankpilot-1.7.0.apk`:
 ```
 23bd24d72e240ff3bf84ea50b8d551782227a2714e6c0df8d6527a9e55e2189d
 ```
-
